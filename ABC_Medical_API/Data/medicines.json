@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 1,
+    "FullName": "Paracetamol 500mg",
+    "Notes": "Effective pain reliever and fever reducer",
+    "Price": 5.99,
+    "Quantity": 500,
+    "Category": "Pain Relief",
+    "Brand": "PharmaCorp",
+    "ExpiryDate": "2026-12-31"
+  },
+  {
+    "Id": 3,
+    "FullName": "Ibuprofen 400mg",
+    "Notes": "Anti-inflammatory and pain relief medication",
+    "Price": 8.75,
+    "Quantity": 350,
+    "Category": "Pain Relief",
+    "Brand": "HealthPlus",
+    "ExpiryDate": "2027-03-15"
+  },
+  {
+    "Id": 4,
+    "FullName": "Lisinopril 10mg",
+    "Notes": "ACE inhibitor for high blood pressure",
+    "Price": 15.00,
+    "Quantity": 150,
+    "Category": "Blood Pressure",
+    "Brand": "CardioMed",
+    "ExpiryDate": "2026-09-20"
+  },
+  {
+    "Id": 5,
+    "FullName": "Cetirizine 10mg",
+    "Notes": "Relief from allergy symptoms",
+    "Price": 6.50,
+    "Quantity": 400,
+    "Category": "Antihistamine",
+    "Brand": "AllerCare",
+    "ExpiryDate": "2027-01-10"
+  },
+  {
+    "Id": 6,
+    "FullName": "Aspirin 100mg",
+    "Notes": "Low-dose aspirin for heart health and pain relief",
+    "Price": 7.25,
+    "Quantity": 300,
+    "Category": "Pain Relief",
+    "Brand": "BayerHealth",
+    "ExpiryDate": "2027-05-15"
+  },
+  {
+    "Id": 7,
+    "FullName": "Vitamin D3 1000 IU",
+    "Notes": "Supports bone health and immune system",
+    "Price": 9.99,
+    "Quantity": 250,
+    "Category": "Supplement",
+    "Brand": "HealthVit",
+    "ExpiryDate": "2028-01-30"
+  }
+]

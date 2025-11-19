@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Learning\\ABC_Medical_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\data\\medicines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:data\\medicines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\abc_medical_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:abc_medical_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\controllers\\medicinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:controllers\\medicinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\repositories\\medicalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:repositories\\medicalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\repositories\\imedicalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:repositories\\imedicalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\services\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:services\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\model\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:model\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|c:\\projects\\learning\\abc_medical_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{19A2CD9B-699E-4692-A555-59B6DA2A2114}|ABC_Medical_API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ABC_Medical_API.http",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\ABC_Medical_API.http",
+              "RelativeDocumentMoniker": "ABC_Medical_API.http",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\ABC_Medical_API.http",
+              "RelativeToolTip": "ABC_Medical_API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-18T18:38:01.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T15:27:54.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:26:16.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Model\\Medicine.cs",
+              "RelativeDocumentMoniker": "Model\\Medicine.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Model\\Medicine.cs",
+              "RelativeToolTip": "Model\\Medicine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:01:50.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "medicines.json",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Data\\medicines.json",
+              "RelativeDocumentMoniker": "Data\\medicines.json",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Data\\medicines.json",
+              "RelativeToolTip": "Data\\medicines.json",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T15:37:56.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMedicineService.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Services\\IMedicineService.cs",
+              "RelativeDocumentMoniker": "Services\\IMedicineService.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Services\\IMedicineService.cs",
+              "RelativeToolTip": "Services\\IMedicineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:19:23.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicineService.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Services\\MedicineService.cs",
+              "RelativeDocumentMoniker": "Services\\MedicineService.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Services\\MedicineService.cs",
+              "RelativeToolTip": "Services\\MedicineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:17:56.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MedicinesController.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Controllers\\MedicinesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MedicinesController.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Controllers\\MedicinesController.cs",
+              "RelativeToolTip": "Controllers\\MedicinesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:08:51.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T15:34:58.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MedicalRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Repositories\\MedicalRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\MedicalRepository.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Repositories\\MedicalRepository.cs",
+              "RelativeToolTip": "Repositories\\MedicalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:14:03.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMedicalRepository.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\ABC_Medical_API\\Repositories\\IMedicalRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IMedicalRepository.cs",
+              "ToolTip": "C:\\Projects\\Learning\\ABC_Medical_API\\Repositories\\IMedicalRepository.cs",
+              "RelativeToolTip": "Repositories\\IMedicalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T15:10:56.985Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

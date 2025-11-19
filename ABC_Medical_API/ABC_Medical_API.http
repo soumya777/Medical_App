@@ -1,0 +1,35 @@
+@ABC_Medical_API_HostAddress = https://localhost:5225
+
+### Get all medicines
+GET {{ABC_Medical_API_HostAddress}}/api/medicines
+Accept: application/json    
+
+###
+
+### Get medicine by ID (Get medicine with ID 1)
+GET {{ABC_Medical_API_HostAddress}}/api/medicines/1
+Accept: application/json
+
+###
+
+### Get medicine by ID (Get medicine with ID 3)
+GET {{ABC_Medical_API_HostAddress}}/api/medicines/3
+Accept: application/json
+
+###
+
+### Add a new medicine
+POST {{ABC_Medical_API_HostAddress}}/api/medicines
+Content-Type: application/json
+
+{
+  "FullName": "Aspirin 100mg",
+  "Brand": "BayerHealth",
+  "Price": 7.25,
+  "Quantity": 300,
+  "Category": "Pain Relief",
+  "Notes": "Low-dose aspirin for heart health and pain relief",
+  "ExpiryDate": "2027-05-15"
+}
+
+###
